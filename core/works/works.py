@@ -1,9 +1,5 @@
 #works.py
 
-from core.works.worker import *
-
-
-
 class Job():
     def __init__(self,title:str,age:int|str,user:object,salary:int|str=200_000) -> None:
         self.age:int|str = int(age)
